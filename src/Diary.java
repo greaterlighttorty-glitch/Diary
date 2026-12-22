@@ -61,4 +61,8 @@ public class Diary {
     public int getEntry() {
         return list.size();
     }
+
+    public boolean matchesPassword(String password) {
+        return this.password != null && this.password.equals(password);
+    }
 }
